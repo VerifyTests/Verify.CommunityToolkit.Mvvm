@@ -3,6 +3,12 @@ on:
   push:
     tags:
       - '[0-9]+\.[0-9]+\.[0-9]+'
+
+# contents to create and publish the release, issues to close the milestone.
+permissions:
+  contents: write
+  issues: write
+
 jobs:
   release:
     runs-on: windows-latest
